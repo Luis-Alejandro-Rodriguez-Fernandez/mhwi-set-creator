@@ -19,6 +19,7 @@ App web (Vite + React + TypeScript, 100 % estática) para montar builds de **Mon
 
 - Fuente: [MHWorldData](https://github.com/gatheringhallstudios/MHWorldData) (licencia MIT), que trae todo el contenido hasta Fatalis con traducciones al español.
 - `scripts/build-data.mjs` convierte sus CSV en `public/data/mhw-data.json` (≈1,9 MB, ≈170 KB con gzip), que se sirve como archivo estático. **No hay ninguna base de datos ni API en tiempo de ejecución.**
+- **Correcciones contrastadas con el juego**: `scripts/sync-kiranico.mjs` compara los datos de MHWorldData con Kiranico (datos extraídos del juego, versión 15.11) y guarda las diferencias en `data-overrides/kiranico.json`, que se aplica al generar los datos. Corrige, entre otras cosas, las armas de Kulve Taroth (MHWorldData las daba con los aumentos de Kulve al máximo en lugar de los valores base), dobles elementos que faltaban, afinidades, filos y resistencias de armadura. Para volver a contrastar: `npm run sync:kiranico -- /ruta/MHWorldData` y después `npm run data -- /ruta/MHWorldData`.
 - Regenerar los datos (descarga los CSV de un commit fijado):
 
   ```bash

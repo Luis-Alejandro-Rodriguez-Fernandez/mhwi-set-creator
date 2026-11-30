@@ -178,5 +178,18 @@ const check = (name: string, got: number, want: number) => {
   check('Manto de evasión+ tras esquiva perfecta: +30% ataque', c.stats!.trueRaw, Math.round((base.stats!.trueRaw - 15) * 1.3 * 10 + 150) / 10)
 }
 
+// --- Datos contrastados con el juego (Kiranico v15.11) tras aplicar data-overrides/kiranico.json
+{
+  const w = (en: string) => raw.weapons.find((x) => x.en === en)!
+  check('Kjárr Fellsword "Thunder": ataque base', w('Kjárr Fellsword "Thunder" (MR)').attack, 1008)
+  check('Kjárr Fellsword "Thunder": trueno base', w('Kjárr Fellsword "Thunder" (MR)').elements[0].value, 480)
+  check('Twin Flames: doble elemento', w('Twin Flames').elements.length, 2)
+  check('Fatalis Demolisher: afinidad', w('Fatalis Demolisher').affinity, -20)
+  check('True Fatalis Gunlance: morado con Artesanía 5', w('True Fatalis Gunlance').sharpness![6], 90)
+  const tg = raw.armor.find((a) => a.en === 'Tentacle Greaves γ+')!
+  check('Tentacle Greaves γ+: Ataque de trueno', tg.skills.find(([sid]) => data.skillById.get(sid)!.en === 'Thunder Attack')![1], 2)
+  check('Demonlord Hair α+: resistencia al trueno', raw.armor.find((a) => a.en === 'Demonlord Hair α+')!.res[2], 4)
+}
+
 console.log(fails ? `\n${fails} fallo(s)` : '\nTodo correcto')
 if (fails) process.exit(1)
