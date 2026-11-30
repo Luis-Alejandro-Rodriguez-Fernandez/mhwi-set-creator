@@ -1,0 +1,4355 @@
+{
+ "source": "mhworld.kiranico.com (datos del juego, versión 15.11)",
+ "generatedAt": "2026-11-30T12:31:10.509Z",
+ "weapons": {
+  "2272": {
+   "en": "Twin Flames",
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 270
+    },
+    {
+     "type": "Fire",
+     "value": 270
+    }
+   ]
+  },
+  "2273": {
+   "en": "Wyvern Lovers",
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 300
+    },
+    {
+     "type": "Fire",
+     "value": 300
+    }
+   ]
+  },
+  "2274": {
+   "en": "Wyvern Strife",
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 360
+    },
+    {
+     "type": "Fire",
+     "value": 360
+    }
+   ]
+  },
+  "2939": {
+   "en": "Mammoth Bowgun I",
+   "attack": 305
+  },
+  "2940": {
+   "en": "Mammoth Bowgun II",
+   "attack": 344
+  },
+  "3155": {
+   "en": "Great Demon Gunlance",
+   "attack": 655
+  },
+  "3239": {
+   "en": "Dark Claw \"Demise\"",
+   "sharpness": [
+    80,
+    20,
+    20,
+    70,
+    40,
+    30,
+    140
+   ]
+  },
+  "3247": {
+   "en": "Fatalis Demolisher",
+   "affinity": -20
+  },
+  "3253": {
+   "en": "True Fatalis Gunlance",
+   "sharpness": [
+    130,
+    20,
+    20,
+    70,
+    40,
+    30,
+    90
+   ]
+  },
+  "3259": {
+   "en": "True Fatalis Dyaus",
+   "attack": 1100
+  },
+  "3261": {
+   "en": "Fatalis Depths",
+   "attack": 370
+  },
+  "10372": {
+   "en": "Kjárr Sword \"Decay\"",
+   "attack": 676
+  },
+  "10374": {
+   "en": "Kjárr Sword \"Water\"",
+   "attack": 610
+  },
+  "10458": {
+   "en": "Gold Water Fellsword (MR)",
+   "attack": 768,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 270
+    }
+   ]
+  },
+  "10459": {
+   "en": "Gold Ice Fellsword (MR)",
+   "attack": 768,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 240
+    }
+   ]
+  },
+  "10460": {
+   "en": "Gold Sleep Fellsword (MR)",
+   "attack": 768,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 210
+    }
+   ]
+  },
+  "10461": {
+   "en": "Glutton Gold Fellsword (MR)",
+   "attack": 768,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 150
+    }
+   ]
+  },
+  "10462": {
+   "en": "Spew Gold Fellsword (MR)",
+   "attack": 768,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 270
+    }
+   ]
+  },
+  "10463": {
+   "en": "Mud Gold Fellsword (MR)",
+   "attack": 864,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 180
+    }
+   ]
+  },
+  "10464": {
+   "en": "Numb Gold Fellsword (MR)",
+   "attack": 672,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 210
+    }
+   ]
+  },
+  "10465": {
+   "en": "Tar Gold Fellsword (MR)",
+   "attack": 816,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 120
+    }
+   ]
+  },
+  "10466": {
+   "en": "Decay Gold Fellsword (MR)",
+   "attack": 816,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 150
+    }
+   ]
+  },
+  "10467": {
+   "en": "King Gold Fellsword (MR)",
+   "attack": 816,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10468": {
+   "en": "Erupter Gold Fellsword (MR)",
+   "attack": 768,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 150
+    }
+   ]
+  },
+  "10469": {
+   "en": "Magma Gold Fellsword (MR)",
+   "attack": 768,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 210
+    }
+   ]
+  },
+  "10470": {
+   "en": "Taroth Blaze \"Glutton\" (MR)",
+   "attack": 960,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 300
+    }
+   ]
+  },
+  "10471": {
+   "en": "Taroth Blaze \"Spew\" (MR)",
+   "attack": 864,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 540
+    }
+   ]
+  },
+  "10472": {
+   "en": "Taroth Blaze \"Mud\" (MR)",
+   "attack": 1008,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 390
+    }
+   ]
+  },
+  "10473": {
+   "en": "Taroth Blaze \"Numb\" (MR)",
+   "attack": 768,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 450
+    }
+   ]
+  },
+  "10474": {
+   "en": "Taroth Blaze \"Tar\" (MR)",
+   "attack": 912,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 270
+    }
+   ]
+  },
+  "10475": {
+   "en": "Taroth Blaze \"Decay\" (MR)",
+   "attack": 960,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 300
+    }
+   ]
+  },
+  "10476": {
+   "en": "Taroth Blaze \"King\" (MR)",
+   "attack": 912,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 240
+    }
+   ]
+  },
+  "10477": {
+   "en": "Taroth Blaze \"Erupter\" (MR)",
+   "attack": 912,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 330
+    }
+   ]
+  },
+  "10478": {
+   "en": "Taroth Blaze \"Magma\" (MR)",
+   "attack": 1008,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 420
+    }
+   ]
+  },
+  "10479": {
+   "en": "Taroth Blaze \"Water\" (MR)",
+   "attack": 912,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 540
+    }
+   ]
+  },
+  "10480": {
+   "en": "Taroth Blaze \"Ice\" (MR)",
+   "attack": 912,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 510
+    }
+   ]
+  },
+  "10481": {
+   "en": "Taroth Blaze \"Sleep\" (MR)",
+   "attack": 912,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 450
+    }
+   ]
+  },
+  "10482": {
+   "en": "Taroth Blaze \"Thunder\" (MR)",
+   "attack": 1008,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 600
+    }
+   ]
+  },
+  "10483": {
+   "en": "Kjárr Fellsword \"Numb\" (MR)",
+   "attack": 840,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 480
+    }
+   ]
+  },
+  "10484": {
+   "en": "Kjárr Fellsword \"Decay\" (MR)",
+   "attack": 984,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 360
+    }
+   ]
+  },
+  "10485": {
+   "en": "Kjárr Fellsword \"King\" (MR)",
+   "attack": 936,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 300
+    }
+   ]
+  },
+  "10486": {
+   "en": "Kjárr Fellsword \"Magma\" (MR)",
+   "attack": 984,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 480
+    }
+   ]
+  },
+  "10487": {
+   "en": "Kjárr Fellsword \"Water\" (MR)",
+   "attack": 912,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 480
+    }
+   ]
+  },
+  "10488": {
+   "en": "Kjárr Fellsword \"Ice\" (MR)",
+   "attack": 912,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 450
+    }
+   ]
+  },
+  "10489": {
+   "en": "Kjárr Fellsword \"Thunder\" (MR)",
+   "attack": 1008,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 480
+    }
+   ]
+  },
+  "10490": {
+   "en": "Gold Water Katana (MR)",
+   "attack": 528,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 210
+    }
+   ]
+  },
+  "10491": {
+   "en": "Gold Poison Katana (MR)",
+   "attack": 528,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 210
+    }
+   ]
+  },
+  "10492": {
+   "en": "Gold Paralysis Katana (MR)",
+   "attack": 495,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 150
+    }
+   ]
+  },
+  "10493": {
+   "en": "Thief Gold Katana (MR)",
+   "attack": 495,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 120
+    }
+   ]
+  },
+  "10494": {
+   "en": "Mire Gold Katana (MR)",
+   "attack": 594,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 180
+    }
+   ]
+  },
+  "10495": {
+   "en": "Spark Gold Katana (MR)",
+   "attack": 528,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 120
+    }
+   ]
+  },
+  "10496": {
+   "en": "Rage Gold Katana (MR)",
+   "attack": 561,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 180
+    }
+   ]
+  },
+  "10497": {
+   "en": "Lurk Gold Katana (MR)",
+   "attack": 396,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 120
+    }
+   ]
+  },
+  "10498": {
+   "en": "Flash Gold Katana (MR)",
+   "attack": 528,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 180
+    }
+   ]
+  },
+  "10499": {
+   "en": "Stream Gold Katana (MR)",
+   "attack": 462,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 180
+    }
+   ]
+  },
+  "10500": {
+   "en": "Decay Gold Katana (MR)",
+   "attack": 561,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 120
+    }
+   ]
+  },
+  "10501": {
+   "en": "Gyre Gold Katana (MR)",
+   "attack": 528,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 90
+    }
+   ]
+  },
+  "10502": {
+   "en": "Magma Gold Katana (MR)",
+   "attack": 528,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 180
+    }
+   ]
+  },
+  "10503": {
+   "en": "Taroth Sword \"Thief\" (MR)",
+   "attack": 561,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 210
+    }
+   ]
+  },
+  "10504": {
+   "en": "Taroth Sword \"Mire\" (MR)",
+   "attack": 660,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 360
+    }
+   ]
+  },
+  "10505": {
+   "en": "Taroth Sword \"Spark\" (MR)",
+   "attack": 594,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 270
+    }
+   ]
+  },
+  "10506": {
+   "en": "Taroth Sword \"Rage\" (MR)",
+   "attack": 693,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 390
+    }
+   ]
+  },
+  "10507": {
+   "en": "Taroth Sword \"Lurk\" (MR)",
+   "attack": 528,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 210
+    }
+   ]
+  },
+  "10508": {
+   "en": "Taroth Sword \"Flash\" (MR)",
+   "attack": 627,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 360
+    }
+   ]
+  },
+  "10509": {
+   "en": "Taroth Sword \"Stream\" (MR)",
+   "attack": 528,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 360
+    }
+   ]
+  },
+  "10510": {
+   "en": "Taroth Sword \"Decay\" (MR)",
+   "attack": 660,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 270
+    }
+   ]
+  },
+  "10511": {
+   "en": "Taroth Sword \"Gyre\" (MR)",
+   "attack": 660,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10512": {
+   "en": "Taroth Sword \"Magma\" (MR)",
+   "attack": 726,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 360
+    }
+   ]
+  },
+  "10513": {
+   "en": "Taroth Sword \"Water\" (MR)",
+   "attack": 627,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 420
+    }
+   ]
+  },
+  "10514": {
+   "en": "Taroth Sword \"Poison\" (MR)",
+   "attack": 627,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 420
+    }
+   ]
+  },
+  "10515": {
+   "en": "Taroth Sword \"Paralysis\" (MR)",
+   "attack": 561,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 330
+    }
+   ]
+  },
+  "10516": {
+   "en": "Taroth Sword \"Fire\" (MR)",
+   "attack": 660,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 450
+    }
+   ]
+  },
+  "10517": {
+   "en": "Kjárr Sword \"Spark\" (MR)",
+   "attack": 627,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 330
+    }
+   ]
+  },
+  "10518": {
+   "en": "Kjárr Sword \"Stream\" (MR)",
+   "attack": 561,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 390
+    }
+   ]
+  },
+  "10519": {
+   "en": "Kjárr Sword \"Decay\" (MR)",
+   "attack": 676,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 330
+    }
+   ]
+  },
+  "10520": {
+   "en": "Kjárr Sword \"Magma\" (MR)",
+   "attack": 693,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 420
+    }
+   ]
+  },
+  "10521": {
+   "en": "Kjárr Sword \"Water\" (MR)",
+   "attack": 610,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 390
+    }
+   ]
+  },
+  "10522": {
+   "en": "Kjárr Sword \"Fire\" (MR)",
+   "attack": 627,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 390
+    }
+   ]
+  },
+  "10523": {
+   "en": "Kjárr Sword \"Paralysis\" (MR)",
+   "attack": 528,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 270
+    }
+   ]
+  },
+  "10524": {
+   "en": "Gold Water Scimitar (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 210
+    }
+   ]
+  },
+  "10525": {
+   "en": "Gold Dragon Scimitar (MR)",
+   "attack": 196,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 210
+    }
+   ]
+  },
+  "10526": {
+   "en": "Gold Blast Scimitar (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 180
+    }
+   ]
+  },
+  "10527": {
+   "en": "Glutton Gold Scimitar (MR)",
+   "attack": 238,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 120
+    }
+   ]
+  },
+  "10528": {
+   "en": "Spew Gold Scimitar (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 180
+    }
+   ]
+  },
+  "10529": {
+   "en": "Mud Gold Scimitar (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 180
+    }
+   ]
+  },
+  "10530": {
+   "en": "Rage Gold Scimitar (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10531": {
+   "en": "Numb Gold Scimitar (MR)",
+   "attack": 196,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 120
+    }
+   ]
+  },
+  "10532": {
+   "en": "Drifter Gold Scimitar (MR)",
+   "attack": 210,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 120
+    }
+   ]
+  },
+  "10533": {
+   "en": "Stream Gold Scimitar (MR)",
+   "attack": 196,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 150
+    }
+   ]
+  },
+  "10534": {
+   "en": "Tar Gold Scimitar (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 120
+    }
+   ]
+  },
+  "10535": {
+   "en": "King Gold Scimitar (MR)",
+   "attack": 210,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10536": {
+   "en": "Myth Gold Scimitar (MR)",
+   "attack": 196,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 180
+    }
+   ]
+  },
+  "10537": {
+   "en": "Taroth Slicer \"Glutton\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 270
+    }
+   ]
+  },
+  "10538": {
+   "en": "Taroth Slicer \"Spew\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 390
+    }
+   ]
+  },
+  "10539": {
+   "en": "Taroth Slicer \"Mud\" (MR)",
+   "attack": 308,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 180
+    }
+   ]
+  },
+  "10540": {
+   "en": "Taroth Slicer \"Rage\" (MR)",
+   "attack": 294,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 240
+    }
+   ]
+  },
+  "10541": {
+   "en": "Taroth Slicer \"Numb\" (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 240
+    }
+   ]
+  },
+  "10542": {
+   "en": "Taroth Slicer \"Drifter\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 270
+    }
+   ]
+  },
+  "10543": {
+   "en": "Taroth Slicer \"Stream\" (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 330
+    }
+   ]
+  },
+  "10544": {
+   "en": "Taroth Slicer \"Tar\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 210
+    }
+   ]
+  },
+  "10545": {
+   "en": "Taroth Slicer \"King\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 180
+    }
+   ]
+  },
+  "10546": {
+   "en": "Taroth Slicer \"Myth\" (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 360
+    }
+   ]
+  },
+  "10547": {
+   "en": "Taroth Slicer \"Water\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 420
+    }
+   ]
+  },
+  "10548": {
+   "en": "Taroth Slicer \"Dragon\" (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 450
+    }
+   ]
+  },
+  "10549": {
+   "en": "Taroth Slicer \"Blast\" (MR)",
+   "attack": 238,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 390
+    }
+   ]
+  },
+  "10550": {
+   "en": "Taroth Slicer \"Fire\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 390
+    }
+   ]
+  },
+  "10551": {
+   "en": "Kjárr Slicer \"Numb\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 210
+    }
+   ]
+  },
+  "10552": {
+   "en": "Kjárr Slicer \"Stream\" (MR)",
+   "attack": 238,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 300
+    }
+   ]
+  },
+  "10553": {
+   "en": "Kjárr Slicer \"King\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 240
+    }
+   ]
+  },
+  "10554": {
+   "en": "Kjárr Slicer \"Myth\" (MR)",
+   "attack": 238,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 330
+    }
+   ]
+  },
+  "10555": {
+   "en": "Kjárr Slicer \"Water\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 330
+    }
+   ]
+  },
+  "10556": {
+   "en": "Kjárr Slicer \"Dragon\" (MR)",
+   "attack": 238,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 360
+    }
+   ]
+  },
+  "10557": {
+   "en": "Kjárr Slicer \"Blast\" (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 330
+    }
+   ]
+  },
+  "10558": {
+   "en": "Gold Water Twinblades (MR)",
+   "attack": 238,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 120
+    }
+   ]
+  },
+  "10559": {
+   "en": "Gold Ice Twinblades (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 120
+    }
+   ]
+  },
+  "10560": {
+   "en": "Gold Poison Twinblades (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 150
+    }
+   ]
+  },
+  "10561": {
+   "en": "Thief Gold Twinblades (MR)",
+   "attack": 210,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 60
+    }
+   ]
+  },
+  "10562": {
+   "en": "Mire Gold Twinblades (MR)",
+   "attack": 182,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 90
+    }
+   ]
+  },
+  "10563": {
+   "en": "Spark Gold Twinblades (MR)",
+   "attack": 196,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 60
+    }
+   ]
+  },
+  "10564": {
+   "en": "Rage Gold Twinblades (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10565": {
+   "en": "Lurk Gold Twinblades (MR)",
+   "attack": 182,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 60
+    }
+   ]
+  },
+  "10566": {
+   "en": "Flash Gold Twinblades (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 90
+    }
+   ]
+  },
+  "10567": {
+   "en": "Claw Gold Twinblades (MR)",
+   "attack": 196,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 60
+    }
+   ]
+  },
+  "10568": {
+   "en": "Horn Gold Twinblades (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 60
+    }
+   ]
+  },
+  "10569": {
+   "en": "Erupter Gold Twinblades (MR)",
+   "attack": 238,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 60
+    }
+   ]
+  },
+  "10570": {
+   "en": "Magma Gold Twinblades (MR)",
+   "attack": 238,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 90
+    }
+   ]
+  },
+  "10571": {
+   "en": "Taroth Daggers \"Thief\" (MR)",
+   "attack": 238,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 90
+    }
+   ]
+  },
+  "10572": {
+   "en": "Taroth Daggers \"Mire\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 210
+    }
+   ]
+  },
+  "10573": {
+   "en": "Taroth Daggers \"Spark\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 150
+    }
+   ]
+  },
+  "10574": {
+   "en": "Taroth Daggers \"Rage\" (MR)",
+   "attack": 294,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 240
+    }
+   ]
+  },
+  "10575": {
+   "en": "Taroth Daggers \"Lurk\" (MR)",
+   "attack": 238,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 90
+    }
+   ]
+  },
+  "10576": {
+   "en": "Taroth Daggers \"Flash\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 210
+    }
+   ]
+  },
+  "10577": {
+   "en": "Taroth Daggers \"Claw\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 90
+    }
+   ]
+  },
+  "10578": {
+   "en": "Taroth Daggers \"Horn\" (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 150
+    }
+   ]
+  },
+  "10579": {
+   "en": "Taroth Daggers \"Erupter\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 150
+    }
+   ]
+  },
+  "10580": {
+   "en": "Taroth Daggers \"Magma\" (MR)",
+   "attack": 280,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 210
+    }
+   ]
+  },
+  "10581": {
+   "en": "Taroth Daggers \"Water\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 270
+    }
+   ]
+  },
+  "10582": {
+   "en": "Taroth Daggers \"Ice\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 270
+    }
+   ]
+  },
+  "10583": {
+   "en": "Taroth Daggers \"Poison\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 330
+    }
+   ]
+  },
+  "10584": {
+   "en": "Taroth Daggers \"Fire\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 180
+    }
+   ]
+  },
+  "10585": {
+   "en": "Kjárr Daggers \"Spark\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 180
+    }
+   ]
+  },
+  "10586": {
+   "en": "Kjárr Daggers \"Rage\" (MR)",
+   "attack": 280,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 210
+    }
+   ]
+  },
+  "10587": {
+   "en": "Kjárr Daggers \"Magma\" (MR)",
+   "attack": 266,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 180
+    }
+   ]
+  },
+  "10588": {
+   "en": "Kjárr Daggers \"Lurk\" (MR)",
+   "attack": 224,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 90
+    }
+   ]
+  },
+  "10589": {
+   "en": "Kjárr Daggers \"Water\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 210
+    }
+   ]
+  },
+  "10590": {
+   "en": "Kjárr Daggers \"Ice\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 210
+    }
+   ]
+  },
+  "10591": {
+   "en": "Kjárr Daggers \"Dragon\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 210
+    }
+   ]
+  },
+  "10592": {
+   "en": "Gold Water Bludgeon (MR)",
+   "attack": 832,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 180
+    }
+   ]
+  },
+  "10593": {
+   "en": "Gold Ice Bludgeon (MR)",
+   "attack": 832,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 210
+    }
+   ]
+  },
+  "10594": {
+   "en": "Gold Thunder Bludgeon (MR)",
+   "attack": 832,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 240
+    }
+   ]
+  },
+  "10595": {
+   "en": "Thief Gold Bludgeon (MR)",
+   "attack": 884,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 120
+    }
+   ]
+  },
+  "10596": {
+   "en": "Spew Gold Bludgeon (MR)",
+   "attack": 780,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 270
+    }
+   ]
+  },
+  "10597": {
+   "en": "Mud Gold Bludgeon (MR)",
+   "attack": 936,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 180
+    }
+   ]
+  },
+  "10598": {
+   "en": "Rage Gold Bludgeon (MR)",
+   "attack": 884,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 210
+    }
+   ]
+  },
+  "10599": {
+   "en": "Numb Gold Bludgeon (MR)",
+   "attack": 728,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 180
+    }
+   ]
+  },
+  "10600": {
+   "en": "Tar Gold Bludgeon (MR)",
+   "attack": 780,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 120
+    }
+   ]
+  },
+  "10601": {
+   "en": "Decay Gold Bludgeon (MR)",
+   "attack": 936,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 120
+    }
+   ]
+  },
+  "10602": {
+   "en": "Horn Gold Bludgeon (MR)",
+   "attack": 988,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 60
+    }
+   ]
+  },
+  "10603": {
+   "en": "Gyre Gold Bludgeon (MR)",
+   "attack": 936,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 60
+    }
+   ]
+  },
+  "10604": {
+   "en": "Taroth Hammer \"Thief\" (MR)",
+   "attack": 884,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 360
+    }
+   ]
+  },
+  "10605": {
+   "en": "Taroth Hammer \"Spew\" (MR)",
+   "attack": 988,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 540
+    }
+   ]
+  },
+  "10606": {
+   "en": "Taroth Hammer \"Mud\" (MR)",
+   "attack": 1092,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 390
+    }
+   ]
+  },
+  "10607": {
+   "en": "Taroth Hammer \"Rage\" (MR)",
+   "attack": 1040,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 450
+    }
+   ]
+  },
+  "10608": {
+   "en": "Taroth Hammer \"Numb\" (MR)",
+   "attack": 832,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 390
+    }
+   ]
+  },
+  "10609": {
+   "en": "Taroth Hammer \"Tar\" (MR)",
+   "attack": 988,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 270
+    }
+   ]
+  },
+  "10610": {
+   "en": "Taroth Hammer \"Decay\" (MR)",
+   "attack": 1040,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 270
+    }
+   ]
+  },
+  "10611": {
+   "en": "Taroth Hammer \"Horn\" (MR)",
+   "attack": 1144,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 90
+    }
+   ]
+  },
+  "10612": {
+   "en": "Taroth Hammer \"Gyre\" (MR)",
+   "attack": 1092,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10613": {
+   "en": "Taroth Hammer \"Water\" (MR)",
+   "attack": 988,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 360
+    }
+   ]
+  },
+  "10614": {
+   "en": "Taroth Hammer \"Ice\" (MR)",
+   "attack": 988,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 510
+    }
+   ]
+  },
+  "10615": {
+   "en": "Taroth Hammer \"Thunder\" (MR)",
+   "attack": 988,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 480
+    }
+   ]
+  },
+  "10616": {
+   "en": "Taroth Hammer \"Sleep\" (MR)",
+   "attack": 1040,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 300
+    }
+   ]
+  },
+  "10617": {
+   "en": "Kjárr Hammer \"Numb\" (MR)",
+   "attack": 936,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 300
+    }
+   ]
+  },
+  "10618": {
+   "en": "Kjárr Hammer \"Decay\" (MR)",
+   "attack": 1040,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 330
+    }
+   ]
+  },
+  "10619": {
+   "en": "Kjárr Hammer \"Gyre\" (MR)",
+   "attack": 1040,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 360
+    }
+   ]
+  },
+  "10620": {
+   "en": "Kjárr Hammer \"Water\" (MR)",
+   "attack": 1040,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 390
+    }
+   ]
+  },
+  "10621": {
+   "en": "Kjárr Hammer \"Ice\" (MR)",
+   "attack": 988,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 480
+    }
+   ]
+  },
+  "10622": {
+   "en": "Kjárr Hammer \"Thunder\" (MR)",
+   "attack": 988,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 450
+    }
+   ]
+  },
+  "10623": {
+   "en": "Kjárr Hammer \"Blast\" (MR)",
+   "attack": 1118,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 270
+    }
+   ]
+  },
+  "10624": {
+   "en": "Gold Water Flute (MR)",
+   "attack": 630,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 300
+    }
+   ]
+  },
+  "10625": {
+   "en": "Gold Dragon Flute (MR)",
+   "attack": 672,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 270
+    }
+   ]
+  },
+  "10626": {
+   "en": "Gold Paralysis Flute (MR)",
+   "attack": 588,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 210
+    }
+   ]
+  },
+  "10627": {
+   "en": "Buzzer Gold Flute (MR)",
+   "attack": 546,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 150
+    }
+   ]
+  },
+  "10628": {
+   "en": "Thief Gold Flute (MR)",
+   "attack": 588,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 180
+    }
+   ]
+  },
+  "10629": {
+   "en": "Spew Gold Flute (MR)",
+   "attack": 630,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 270
+    }
+   ]
+  },
+  "10630": {
+   "en": "Rage Gold Flute (MR)",
+   "attack": 714,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 210
+    }
+   ]
+  },
+  "10631": {
+   "en": "Drifter Gold Flute (MR)",
+   "attack": 630,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 210
+    }
+   ]
+  },
+  "10632": {
+   "en": "Stream Gold Flute (MR)",
+   "attack": 588,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 180
+    }
+   ]
+  },
+  "10633": {
+   "en": "Tar Gold Flute (MR)",
+   "attack": 714,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 120
+    }
+   ]
+  },
+  "10634": {
+   "en": "Myth Gold Flute (MR)",
+   "attack": 504,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 270
+    }
+   ]
+  },
+  "10635": {
+   "en": "Crusher Gold Flute (MR)",
+   "attack": 714,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 90
+    }
+   ]
+  },
+  "10636": {
+   "en": "Taroth Pipe \"Buzzer\" (MR)",
+   "attack": 672,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 300
+    }
+   ]
+  },
+  "10637": {
+   "en": "Taroth Pipe \"Thief\" (MR)",
+   "attack": 714,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 360
+    }
+   ]
+  },
+  "10638": {
+   "en": "Taroth Pipe \"Spew\" (MR)",
+   "attack": 756,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 540
+    }
+   ]
+  },
+  "10639": {
+   "en": "Taroth Pipe \"Rage\" (MR)",
+   "attack": 840,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 450
+    }
+   ]
+  },
+  "10640": {
+   "en": "Taroth Pipe \"Drifter\" (MR)",
+   "attack": 714,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 420
+    }
+   ]
+  },
+  "10641": {
+   "en": "Taroth Pipe \"Stream\" (MR)",
+   "attack": 672,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 360
+    }
+   ]
+  },
+  "10642": {
+   "en": "Taroth Pipe \"Tar\" (MR)",
+   "attack": 798,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 270
+    }
+   ]
+  },
+  "10643": {
+   "en": "Taroth Pipe \"Myth\" (MR)",
+   "attack": 630,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 540
+    }
+   ]
+  },
+  "10644": {
+   "en": "Taroth Pipe \"Crusher\" (MR)",
+   "attack": 798,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 150
+    }
+   ]
+  },
+  "10645": {
+   "en": "Taroth Pipe \"Water\" (MR)",
+   "attack": 714,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 630
+    }
+   ]
+  },
+  "10646": {
+   "en": "Taroth Pipe \"Dragon\" (MR)",
+   "attack": 756,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 540
+    }
+   ]
+  },
+  "10647": {
+   "en": "Taroth Pipe \"Paralysis\" (MR)",
+   "attack": 840,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 420
+    }
+   ]
+  },
+  "10648": {
+   "en": "Taroth Pipe \"Sleep\" (MR)",
+   "attack": 798,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 420
+    }
+   ]
+  },
+  "10649": {
+   "en": "Kjárr Pipe \"Paralysis\" (MR)",
+   "attack": 798,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 300
+    }
+   ]
+  },
+  "10650": {
+   "en": "Kjárr Pipe \"Rage\" (MR)",
+   "attack": 798,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 390
+    }
+   ]
+  },
+  "10651": {
+   "en": "Kjárr Pipe \"Myth\" (MR)",
+   "attack": 672,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 510
+    }
+   ]
+  },
+  "10652": {
+   "en": "Kjárr Pipe \"Crusher\" (MR)",
+   "attack": 798,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 300
+    }
+   ]
+  },
+  "10653": {
+   "en": "Kjárr Pipe \"Stream\" (MR)",
+   "attack": 672,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 510
+    }
+   ]
+  },
+  "10654": {
+   "en": "Kjárr Pipe \"Water\" (MR)",
+   "attack": 714,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 450
+    }
+   ]
+  },
+  "10655": {
+   "en": "Kjárr Pipe \"Dragon\" (MR)",
+   "attack": 756,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 420
+    }
+   ]
+  },
+  "10656": {
+   "en": "Gold Water Defender (MR)",
+   "attack": 345,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 210
+    }
+   ]
+  },
+  "10657": {
+   "en": "Gold Thunder Defender (MR)",
+   "attack": 299,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 270
+    }
+   ]
+  },
+  "10658": {
+   "en": "Gold Sleep Defender (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 210
+    }
+   ]
+  },
+  "10659": {
+   "en": "Thief Gold Defender (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 90
+    }
+   ]
+  },
+  "10660": {
+   "en": "Spew Gold Defender (MR)",
+   "attack": 345,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 270
+    }
+   ]
+  },
+  "10661": {
+   "en": "Mud Gold Defender (MR)",
+   "attack": 345,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 120
+    }
+   ]
+  },
+  "10662": {
+   "en": "Lurk Gold Defender (MR)",
+   "attack": 299,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 120
+    }
+   ]
+  },
+  "10663": {
+   "en": "Stream Gold Defender (MR)",
+   "attack": 299,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 150
+    }
+   ]
+  },
+  "10664": {
+   "en": "Claw Gold Defender (MR)",
+   "attack": 299,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 60
+    }
+   ]
+  },
+  "10665": {
+   "en": "Decay Gold Defender (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 120
+    }
+   ]
+  },
+  "10666": {
+   "en": "King Gold Defender (MR)",
+   "attack": 299,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 150
+    }
+   ]
+  },
+  "10667": {
+   "en": "Crusher Gold Defender (MR)",
+   "attack": 345,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 90
+    }
+   ]
+  },
+  "10668": {
+   "en": "Taroth Crest \"Thief\" (MR)",
+   "attack": 391,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 210
+    }
+   ]
+  },
+  "10669": {
+   "en": "Taroth Crest \"Spew\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 540
+    }
+   ]
+  },
+  "10670": {
+   "en": "Taroth Crest \"Mud\" (MR)",
+   "attack": 437,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 240
+    }
+   ]
+  },
+  "10671": {
+   "en": "Taroth Crest \"Lurk\" (MR)",
+   "attack": 368,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 270
+    }
+   ]
+  },
+  "10672": {
+   "en": "Taroth Crest \"Stream\" (MR)",
+   "attack": 368,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 300
+    }
+   ]
+  },
+  "10673": {
+   "en": "Taroth Crest \"Claw\" (MR)",
+   "attack": 437,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 90
+    }
+   ]
+  },
+  "10674": {
+   "en": "Taroth Crest \"Decay\" (MR)",
+   "attack": 391,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 270
+    }
+   ]
+  },
+  "10675": {
+   "en": "Taroth Crest \"King\" (MR)",
+   "attack": 368,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 300
+    }
+   ]
+  },
+  "10676": {
+   "en": "Taroth Crest \"Crusher\" (MR)",
+   "attack": 391,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 210
+    }
+   ]
+  },
+  "10677": {
+   "en": "Taroth Crest \"Water\" (MR)",
+   "attack": 437,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 420
+    }
+   ]
+  },
+  "10678": {
+   "en": "Taroth Crest \"Thunder\" (MR)",
+   "attack": 368,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 600
+    }
+   ]
+  },
+  "10679": {
+   "en": "Taroth Crest \"Sleep\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 450
+    }
+   ]
+  },
+  "10680": {
+   "en": "Taroth Crest \"Poison\" (MR)",
+   "attack": 460,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 630
+    }
+   ]
+  },
+  "10681": {
+   "en": "Kjárr Crest \"Paralysis\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 210
+    }
+   ]
+  },
+  "10682": {
+   "en": "Kjárr Crest \"Stream\" (MR)",
+   "attack": 391,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 390
+    }
+   ]
+  },
+  "10683": {
+   "en": "Kjárr Crest \"Decay\" (MR)",
+   "attack": 391,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 330
+    }
+   ]
+  },
+  "10684": {
+   "en": "Kjárr Crest \"King\" (MR)",
+   "attack": 391,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 390
+    }
+   ]
+  },
+  "10685": {
+   "en": "Kjárr Crest \"Crusher\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 270
+    }
+   ]
+  },
+  "10686": {
+   "en": "Kjárr Crest \"Water\" (MR)",
+   "attack": 437,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 300
+    }
+   ]
+  },
+  "10687": {
+   "en": "Kjárr Crest \"Thunder\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 420
+    }
+   ]
+  },
+  "10688": {
+   "en": "Gold Water Exploder (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 210
+    }
+   ]
+  },
+  "10689": {
+   "en": "Gold Poison Exploder (MR)",
+   "attack": 299,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 210
+    }
+   ]
+  },
+  "10690": {
+   "en": "Gold Sleep Exploder (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 210
+    }
+   ]
+  },
+  "10691": {
+   "en": "Glutton Gold Exploder (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 90
+    }
+   ]
+  },
+  "10692": {
+   "en": "Mire Gold Exploder (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 180
+    }
+   ]
+  },
+  "10693": {
+   "en": "Mud Gold Exploder (MR)",
+   "attack": 299,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 180
+    }
+   ]
+  },
+  "10694": {
+   "en": "Spark Gold Exploder (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 120
+    }
+   ]
+  },
+  "10695": {
+   "en": "Rage Gold Exploder (MR)",
+   "attack": 345,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 210
+    }
+   ]
+  },
+  "10696": {
+   "en": "Numb Gold Exploder (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 210
+    }
+   ]
+  },
+  "10697": {
+   "en": "Stream Gold Exploder (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 180
+    }
+   ]
+  },
+  "10698": {
+   "en": "Decay Gold Exploder (MR)",
+   "attack": 368,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 120
+    }
+   ]
+  },
+  "10699": {
+   "en": "King Gold Exploder (MR)",
+   "attack": 322,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10700": {
+   "en": "Bomber Gold Exploder (MR)",
+   "attack": 368,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 90
+    }
+   ]
+  },
+  "10701": {
+   "en": "Taroth Buster \"Glutton\" (MR)",
+   "attack": 437,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 180
+    }
+   ]
+  },
+  "10702": {
+   "en": "Taroth Buster \"Mire\" (MR)",
+   "attack": 437,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 360
+    }
+   ]
+  },
+  "10703": {
+   "en": "Taroth Buster \"Mud\" (MR)",
+   "attack": 391,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 390
+    }
+   ]
+  },
+  "10704": {
+   "en": "Taroth Buster \"Spark\" (MR)",
+   "attack": 391,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 270
+    }
+   ]
+  },
+  "10705": {
+   "en": "Taroth Buster \"Rage\" (MR)",
+   "attack": 460,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 450
+    }
+   ]
+  },
+  "10706": {
+   "en": "Taroth Buster \"Numb\" (MR)",
+   "attack": 368,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 450
+    }
+   ]
+  },
+  "10707": {
+   "en": "Taroth Buster \"Stream\" (MR)",
+   "attack": 368,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 360
+    }
+   ]
+  },
+  "10708": {
+   "en": "Taroth Buster \"Decay\" (MR)",
+   "attack": 460,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 270
+    }
+   ]
+  },
+  "10709": {
+   "en": "Taroth Buster \"King\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 240
+    }
+   ]
+  },
+  "10710": {
+   "en": "Taroth Buster \"Bomber\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 210
+    }
+   ]
+  },
+  "10711": {
+   "en": "Taroth Buster \"Water\" (MR)",
+   "attack": 437,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 450
+    }
+   ]
+  },
+  "10712": {
+   "en": "Taroth Buster \"Poison\" (MR)",
+   "attack": 460,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 450
+    }
+   ]
+  },
+  "10713": {
+   "en": "Taroth Buster \"Sleep\" (MR)",
+   "attack": 437,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 450
+    }
+   ]
+  },
+  "10714": {
+   "en": "Taroth Buster \"Ice\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 450
+    }
+   ]
+  },
+  "10715": {
+   "en": "Kjárr Buster \"Stream\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 390
+    }
+   ]
+  },
+  "10716": {
+   "en": "Kjárr Buster \"Decay\" (MR)",
+   "attack": 437,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 300
+    }
+   ]
+  },
+  "10717": {
+   "en": "Kjárr Buster \"King\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 390
+    }
+   ]
+  },
+  "10718": {
+   "en": "Kjárr Buster \"Bomber\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 330
+    }
+   ]
+  },
+  "10719": {
+   "en": "Kjárr Buster \"Spark\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 330
+    }
+   ]
+  },
+  "10720": {
+   "en": "Kjárr Buster \"Paralysis\" (MR)",
+   "attack": 414,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 360
+    }
+   ]
+  },
+  "10721": {
+   "en": "Kjárr Buster \"Water\" (MR)",
+   "attack": 437,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 420
+    }
+   ]
+  },
+  "10722": {
+   "en": "Gold Thunder Chopper (MR)",
+   "attack": 455,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 240
+    }
+   ]
+  },
+  "10723": {
+   "en": "Gold Paralysis Chopper (MR)",
+   "attack": 525,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 210
+    }
+   ]
+  },
+  "10724": {
+   "en": "Gold Sleep Chopper (MR)",
+   "attack": 490,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 180
+    }
+   ]
+  },
+  "10725": {
+   "en": "Glutton Gold Chopper (MR)",
+   "attack": 560,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 90
+    }
+   ]
+  },
+  "10726": {
+   "en": "Mire Gold Chopper (MR)",
+   "attack": 560,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 150
+    }
+   ]
+  },
+  "10727": {
+   "en": "Mud Gold Chopper (MR)",
+   "attack": 560,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 90
+    }
+   ]
+  },
+  "10728": {
+   "en": "Drifter Gold Chopper (MR)",
+   "attack": 525,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 210
+    }
+   ]
+  },
+  "10729": {
+   "en": "Stream Gold Chopper (MR)",
+   "attack": 455,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 150
+    }
+   ]
+  },
+  "10730": {
+   "en": "Decay Gold Chopper (MR)",
+   "attack": 525,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 90
+    }
+   ]
+  },
+  "10731": {
+   "en": "King Gold Chopper (MR)",
+   "attack": 490,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 90
+    }
+   ]
+  },
+  "10732": {
+   "en": "Horn Gold Chopper (MR)",
+   "attack": 665,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 120
+    }
+   ]
+  },
+  "10733": {
+   "en": "Gyre Gold Chopper (MR)",
+   "attack": 560,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 60
+    }
+   ]
+  },
+  "10734": {
+   "en": "Bomber Gold Chopper (MR)",
+   "attack": 595,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 90
+    }
+   ]
+  },
+  "10735": {
+   "en": "Taroth Axe \"Glutton\" (MR)",
+   "attack": 665,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 150
+    }
+   ]
+  },
+  "10736": {
+   "en": "Taroth Axe \"Mire\" (MR)",
+   "attack": 665,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 300
+    }
+   ]
+  },
+  "10737": {
+   "en": "Taroth Axe \"Mud\" (MR)",
+   "attack": 735,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 180
+    }
+   ]
+  },
+  "10738": {
+   "en": "Taroth Axe \"Drifter\" (MR)",
+   "attack": 595,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 420
+    }
+   ]
+  },
+  "10739": {
+   "en": "Taroth Axe \"Stream\" (MR)",
+   "attack": 560,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 300
+    }
+   ]
+  },
+  "10740": {
+   "en": "Taroth Axe \"Decay\" (MR)",
+   "attack": 595,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 210
+    }
+   ]
+  },
+  "10741": {
+   "en": "Taroth Axe \"King\" (MR)",
+   "attack": 665,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 210
+    }
+   ]
+  },
+  "10742": {
+   "en": "Taroth Axe \"Horn\" (MR)",
+   "attack": 805,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 240
+    }
+   ]
+  },
+  "10743": {
+   "en": "Taroth Axe \"Gyre\" (MR)",
+   "attack": 735,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10744": {
+   "en": "Taroth Axe \"Bomber\" (MR)",
+   "attack": 630,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 180
+    }
+   ]
+  },
+  "10745": {
+   "en": "Taroth Axe \"Thunder\" (MR)",
+   "attack": 560,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 480
+    }
+   ]
+  },
+  "10746": {
+   "en": "Taroth Axe \"Paralysis\" (MR)",
+   "attack": 735,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 450
+    }
+   ]
+  },
+  "10747": {
+   "en": "Taroth Axe \"Sleep\" (MR)",
+   "attack": 665,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 360
+    }
+   ]
+  },
+  "10748": {
+   "en": "Taroth Axe \"Water\" (MR)",
+   "attack": 700,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 480
+    }
+   ]
+  },
+  "10749": {
+   "en": "Kjárr Axe \"Stream\" (MR)",
+   "attack": 595,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 330
+    }
+   ]
+  },
+  "10750": {
+   "en": "Kjárr Axe \"Decay\" (MR)",
+   "attack": 595,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 270
+    }
+   ]
+  },
+  "10751": {
+   "en": "Kjárr Axe \"King\" (MR)",
+   "attack": 665,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 300
+    }
+   ]
+  },
+  "10752": {
+   "en": "Kjárr Axe \"Bomber\" (MR)",
+   "attack": 665,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 270
+    }
+   ]
+  },
+  "10753": {
+   "en": "Kjárr Axe \"Thunder\" (MR)",
+   "attack": 595,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 330
+    }
+   ]
+  },
+  "10754": {
+   "en": "Kjárr Axe \"Water\" (MR)",
+   "attack": 665,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 360
+    }
+   ]
+  },
+  "10755": {
+   "en": "Kjárr Axe \"Paralysis\" (MR)",
+   "attack": 700,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 330
+    }
+   ]
+  },
+  "10756": {
+   "en": "Gold Ice Cutter (MR)",
+   "attack": 504,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 180
+    }
+   ]
+  },
+  "10757": {
+   "en": "Gold Thunder Cutter (MR)",
+   "attack": 504,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 210
+    }
+   ]
+  },
+  "10758": {
+   "en": "Gold Sleep Cutter (MR)",
+   "attack": 504,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 120
+    }
+   ]
+  },
+  "10759": {
+   "en": "Glutton Gold Cutter (MR)",
+   "attack": 540,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 90
+    }
+   ]
+  },
+  "10760": {
+   "en": "Mire Gold Cutter (MR)",
+   "attack": 576,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 150
+    }
+   ]
+  },
+  "10761": {
+   "en": "Spark Gold Cutter (MR)",
+   "attack": 540,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 120
+    }
+   ]
+  },
+  "10762": {
+   "en": "Numb Gold Cutter (MR)",
+   "attack": 504,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 150
+    }
+   ]
+  },
+  "10763": {
+   "en": "Claw Gold Cutter (MR)",
+   "attack": 504,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 90
+    }
+   ]
+  },
+  "10764": {
+   "en": "Decay Gold Cutter (MR)",
+   "attack": 576,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 120
+    }
+   ]
+  },
+  "10765": {
+   "en": "King Gold Cutter (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10766": {
+   "en": "Horn Gold Cutter (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 120
+    }
+   ]
+  },
+  "10767": {
+   "en": "Crusher Gold Cutter (MR)",
+   "attack": 540,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 90
+    }
+   ]
+  },
+  "10768": {
+   "en": "Taroth Strongarm \"Glutton\" (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 90
+    }
+   ]
+  },
+  "10769": {
+   "en": "Taroth Strongarm \"Mire\" (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 180
+    }
+   ]
+  },
+  "10770": {
+   "en": "Taroth Strongarm \"Spark\" (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 150
+    }
+   ]
+  },
+  "10771": {
+   "en": "Taroth Strongarm \"Numb\" (MR)",
+   "attack": 576,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 150
+    }
+   ]
+  },
+  "10772": {
+   "en": "Taroth Strongarm \"Claw\" (MR)",
+   "attack": 648,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 90
+    }
+   ]
+  },
+  "10773": {
+   "en": "Taroth Strongarm \"Decay\" (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 120
+    }
+   ]
+  },
+  "10774": {
+   "en": "Taroth Strongarm \"King\" (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 180
+    }
+   ]
+  },
+  "10775": {
+   "en": "Taroth Strongarm \"Horn\" (MR)",
+   "attack": 828,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 210
+    }
+   ]
+  },
+  "10776": {
+   "en": "Taroth Strongarm \"Crusher\" (MR)",
+   "attack": 648,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 90
+    }
+   ]
+  },
+  "10777": {
+   "en": "Taroth Strongarm \"Ice\" (MR)",
+   "attack": 648,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 390
+    }
+   ]
+  },
+  "10778": {
+   "en": "Taroth Strongarm \"Thunder\" (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 420
+    }
+   ]
+  },
+  "10779": {
+   "en": "Taroth Strongarm \"Sleep\" (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 270
+    }
+   ]
+  },
+  "10780": {
+   "en": "Taroth Strongarm \"Water\" (MR)",
+   "attack": 648,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 300
+    }
+   ]
+  },
+  "10781": {
+   "en": "Kjárr Strongarm \"Spark\" (MR)",
+   "attack": 720,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 300
+    }
+   ]
+  },
+  "10782": {
+   "en": "Kjárr Strongarm \"Numb\" (MR)",
+   "attack": 648,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 330
+    }
+   ]
+  },
+  "10783": {
+   "en": "Kjárr Strongarm \"Decay\" (MR)",
+   "attack": 720,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 300
+    }
+   ]
+  },
+  "10784": {
+   "en": "Kjárr Strongarm \"King\" (MR)",
+   "attack": 720,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 300
+    }
+   ]
+  },
+  "10785": {
+   "en": "Kjárr Strongarm \"Ice\" (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 480
+    }
+   ]
+  },
+  "10786": {
+   "en": "Kjárr Strongarm \"Crusher\" (MR)",
+   "attack": 720,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 300
+    }
+   ]
+  },
+  "10787": {
+   "en": "Kjárr Strongarm \"Water\" (MR)",
+   "attack": 684,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 330
+    }
+   ]
+  },
+  "10788": {
+   "en": "Gold Water Naginata (MR)",
+   "attack": 465,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 180
+    }
+   ]
+  },
+  "10789": {
+   "en": "Gold Ice Naginata (MR)",
+   "attack": 434,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 180
+    }
+   ]
+  },
+  "10790": {
+   "en": "Gold Paralysis Naginata (MR)",
+   "attack": 434,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 180
+    }
+   ]
+  },
+  "10791": {
+   "en": "Thief Gold Naginata (MR)",
+   "attack": 465,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 120
+    }
+   ]
+  },
+  "10792": {
+   "en": "Spew Gold Naginata (MR)",
+   "attack": 465,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 180
+    }
+   ]
+  },
+  "10793": {
+   "en": "Spark Gold Naginata (MR)",
+   "attack": 465,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 120
+    }
+   ]
+  },
+  "10794": {
+   "en": "Flash Gold Naginata (MR)",
+   "attack": 527,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 150
+    }
+   ]
+  },
+  "10795": {
+   "en": "Claw Gold Naginata (MR)",
+   "attack": 434,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 60
+    }
+   ]
+  },
+  "10796": {
+   "en": "Decay Gold Naginata (MR)",
+   "attack": 465,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 90
+    }
+   ]
+  },
+  "10797": {
+   "en": "King Gold Naginata (MR)",
+   "attack": 496,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10798": {
+   "en": "Horn Gold Naginata (MR)",
+   "attack": 620,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 120
+    }
+   ]
+  },
+  "10799": {
+   "en": "Crusher Gold Naginata (MR)",
+   "attack": 465,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 90
+    }
+   ]
+  },
+  "10800": {
+   "en": "Taroth Glaive \"Thief\" (MR)",
+   "attack": 527,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 210
+    }
+   ]
+  },
+  "10801": {
+   "en": "Taroth Glaive \"Spew\" (MR)",
+   "attack": 558,
+   "elements": [
+    {
+     "type": "Poison",
+     "value": 390
+    }
+   ]
+  },
+  "10802": {
+   "en": "Taroth Glaive \"Spark\" (MR)",
+   "attack": 558,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 240
+    }
+   ]
+  },
+  "10803": {
+   "en": "Taroth Glaive \"Flash\" (MR)",
+   "attack": 589,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 300
+    }
+   ]
+  },
+  "10804": {
+   "en": "Taroth Glaive \"Claw\" (MR)",
+   "attack": 558,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 90
+    }
+   ]
+  },
+  "10805": {
+   "en": "Taroth Glaive \"Decay\" (MR)",
+   "attack": 527,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 180
+    }
+   ]
+  },
+  "10806": {
+   "en": "Taroth Glaive \"King\" (MR)",
+   "attack": 589,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 210
+    }
+   ]
+  },
+  "10807": {
+   "en": "Taroth Glaive \"Horn\" (MR)",
+   "attack": 713,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 240
+    }
+   ]
+  },
+  "10808": {
+   "en": "Taroth Glaive \"Crusher\" (MR)",
+   "attack": 558,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 150
+    }
+   ]
+  },
+  "10809": {
+   "en": "Taroth Glaive \"Water\" (MR)",
+   "attack": 620,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 360
+    }
+   ]
+  },
+  "10810": {
+   "en": "Taroth Glaive \"Ice\" (MR)",
+   "attack": 527,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 390
+    }
+   ]
+  },
+  "10811": {
+   "en": "Taroth Glaive \"Paralysis\" (MR)",
+   "attack": 620,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 300
+    }
+   ]
+  },
+  "10812": {
+   "en": "Taroth Glaive \"Sleep\" (MR)",
+   "attack": 558,
+   "elements": [
+    {
+     "type": "Sleep",
+     "value": 270
+    }
+   ]
+  },
+  "10813": {
+   "en": "Kjárr Glaive \"Spark\" (MR)",
+   "attack": 589,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 300
+    }
+   ]
+  },
+  "10814": {
+   "en": "Kjárr Glaive \"Decay\" (MR)",
+   "attack": 527,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 360
+    }
+   ]
+  },
+  "10815": {
+   "en": "Kjárr Glaive \"King\" (MR)",
+   "attack": 589,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 270
+    }
+   ]
+  },
+  "10816": {
+   "en": "Kjárr Glaive \"Crusher\" (MR)",
+   "attack": 558,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 270
+    }
+   ]
+  },
+  "10817": {
+   "en": "Kjárr Glaive \"Water\" (MR)",
+   "attack": 620,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 270
+    }
+   ]
+  },
+  "10818": {
+   "en": "Kjárr Glaive \"Ice\" (MR)",
+   "attack": 558,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 240
+    }
+   ]
+  },
+  "10819": {
+   "en": "Kjárr Glaive \"Paralysis\" (MR)",
+   "attack": 620,
+   "elements": [
+    {
+     "type": "Paralysis",
+     "value": 210
+    }
+   ]
+  },
+  "10820": {
+   "en": "Gold Pierce Razer (MR)",
+   "attack": 195
+  },
+  "10821": {
+   "en": "Gold Spread Razer (MR)",
+   "attack": 195
+  },
+  "10822": {
+   "en": "Gold Shot Razer (MR)",
+   "attack": 208
+  },
+  "10823": {
+   "en": "Glutton Gold Razer (MR)",
+   "attack": 221
+  },
+  "10824": {
+   "en": "Mire Gold Razer (MR)",
+   "attack": 208
+  },
+  "10825": {
+   "en": "Mud Gold Razer (MR)",
+   "attack": 221
+  },
+  "10826": {
+   "en": "Rage Gold Razer (MR)",
+   "attack": 221
+  },
+  "10827": {
+   "en": "Drifter Gold Razer (MR)",
+   "attack": 182
+  },
+  "10828": {
+   "en": "Claw Gold Razer (MR)",
+   "attack": 195
+  },
+  "10829": {
+   "en": "Decay Gold Razer (MR)",
+   "attack": 221
+  },
+  "10830": {
+   "en": "King Gold Razer (MR)",
+   "attack": 195
+  },
+  "10831": {
+   "en": "Erupter Gold Razer (MR)",
+   "attack": 208
+  },
+  "10832": {
+   "en": "Bomber Gold Razer (MR)",
+   "attack": 221
+  },
+  "10833": {
+   "en": "Taroth Blitz \"Glutton\" (MR)",
+   "attack": 260
+  },
+  "10834": {
+   "en": "Taroth Blitz \"Mire\" (MR)",
+   "attack": 247
+  },
+  "10835": {
+   "en": "Taroth Blitz \"Mud\" (MR)",
+   "attack": 260
+  },
+  "10836": {
+   "en": "Taroth Blitz \"Rage\" (MR)",
+   "attack": 273
+  },
+  "10837": {
+   "en": "Taroth Blitz \"Drifter\" (MR)",
+   "attack": 221
+  },
+  "10838": {
+   "en": "Taroth Blitz \"Claw\" (MR)",
+   "attack": 234
+  },
+  "10839": {
+   "en": "Taroth Blitz \"Decay\" (MR)",
+   "attack": 260
+  },
+  "10840": {
+   "en": "Taroth Blitz \"King\" (MR)",
+   "attack": 247
+  },
+  "10841": {
+   "en": "Taroth Blitz \"Erupter\" (MR)",
+   "attack": 247
+  },
+  "10842": {
+   "en": "Taroth Blitz \"Bomber\" (MR)",
+   "attack": 260
+  },
+  "10843": {
+   "en": "Taroth Blitz \"Pierce\" (MR)",
+   "attack": 260
+  },
+  "10844": {
+   "en": "Taroth Blitz \"Spread\" (MR)",
+   "attack": 247
+  },
+  "10845": {
+   "en": "Taroth Blitz \"Shot\" (MR)",
+   "attack": 273
+  },
+  "10846": {
+   "en": "Taroth Blitz \"Support\" (MR)",
+   "attack": 247
+  },
+  "10847": {
+   "en": "Kjárr Blitz \"Bomber\" (MR)",
+   "attack": 260
+  },
+  "10848": {
+   "en": "Kjárr Blitz \"Claw\" (MR)",
+   "attack": 247
+  },
+  "10849": {
+   "en": "Kjárr Blitz \"Decay\" (MR)",
+   "attack": 273
+  },
+  "10850": {
+   "en": "Kjárr Blitz \"King\" (MR)",
+   "attack": 260
+  },
+  "10851": {
+   "en": "Kjárr Blitz \"Thunder\" (MR)",
+   "attack": 260
+  },
+  "10852": {
+   "en": "Kjárr Blitz \"Ice\" (MR)",
+   "attack": 260
+  },
+  "10853": {
+   "en": "Gold Support Cannon (MR)",
+   "attack": 210
+  },
+  "10854": {
+   "en": "Gold Blast Cannon (MR)",
+   "attack": 210
+  },
+  "10855": {
+   "en": "Gold Icewater Cannon (MR)",
+   "attack": 225
+  },
+  "10856": {
+   "en": "Glutton Gold Cannon (MR)",
+   "attack": 225
+  },
+  "10857": {
+   "en": "Spew Gold Cannon (MR)",
+   "attack": 225
+  },
+  "10858": {
+   "en": "Spark Gold Cannon (MR)",
+   "attack": 210
+  },
+  "10859": {
+   "en": "Rage Gold Cannon (MR)",
+   "attack": 255
+  },
+  "10860": {
+   "en": "Flash Gold Cannon (MR)",
+   "attack": 210
+  },
+  "10861": {
+   "en": "Tar Gold Cannon (MR)",
+   "attack": 225
+  },
+  "10862": {
+   "en": "Horn Gold Cannon (MR)",
+   "attack": 270
+  },
+  "10863": {
+   "en": "Crusher Gold Cannon (MR)",
+   "attack": 240
+  },
+  "10864": {
+   "en": "Magma Gold Cannon (MR)",
+   "attack": 270
+  },
+  "10865": {
+   "en": "Taroth Assault \"Glutton\" (MR)",
+   "attack": 270
+  },
+  "10866": {
+   "en": "Taroth Assault \"Spew\" (MR)",
+   "attack": 270
+  },
+  "10867": {
+   "en": "Taroth Assault \"Spark\" (MR)",
+   "attack": 255
+  },
+  "10868": {
+   "en": "Taroth Assault \"Rage\" (MR)",
+   "attack": 300
+  },
+  "10869": {
+   "en": "Taroth Assault \"Flash\" (MR)",
+   "attack": 255
+  },
+  "10870": {
+   "en": "Taroth Assault \"Tar\" (MR)",
+   "attack": 270
+  },
+  "10871": {
+   "en": "Taroth Assault \"Horn\" (MR)",
+   "attack": 330
+  },
+  "10872": {
+   "en": "Taroth Assault \"Crusher\" (MR)",
+   "attack": 285
+  },
+  "10873": {
+   "en": "Taroth Assault \"Magma\" (MR)",
+   "attack": 315
+  },
+  "10874": {
+   "en": "Taroth Assault \"Support\" (MR)",
+   "attack": 270
+  },
+  "10875": {
+   "en": "Taroth Assault \"Blast\" (MR)",
+   "attack": 285
+  },
+  "10876": {
+   "en": "Taroth Assault \"Icewater\" (MR)",
+   "attack": 285
+  },
+  "10877": {
+   "en": "Taroth Assault \"Pierce\" (MR)",
+   "attack": 285
+  },
+  "10878": {
+   "en": "Kjárr Assault \"Rage\" (MR)",
+   "attack": 300
+  },
+  "10879": {
+   "en": "Kjárr Assault \"Horn\" (MR)",
+   "attack": 330
+  },
+  "10880": {
+   "en": "Kjárr Assault \"Spark\" (MR)",
+   "attack": 285
+  },
+  "10881": {
+   "en": "Kjárr Assault \"Magma\" (MR)",
+   "attack": 315
+  },
+  "10882": {
+   "en": "Kjárr Assault \"Water\" (MR)",
+   "attack": 285
+  },
+  "10883": {
+   "en": "Kjárr Assault \"Ice\" (MR)",
+   "attack": 300
+  },
+  "10884": {
+   "en": "Gold Water Piercer (MR)",
+   "attack": 180,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 210
+    }
+   ]
+  },
+  "10885": {
+   "en": "Gold Thunder Piercer (MR)",
+   "attack": 168,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 210
+    }
+   ]
+  },
+  "10886": {
+   "en": "Gold Blast Piercer (MR)",
+   "attack": 168,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 180
+    }
+   ]
+  },
+  "10887": {
+   "en": "Thief Gold Piercer (MR)",
+   "attack": 168,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 90
+    }
+   ]
+  },
+  "10888": {
+   "en": "Spew Gold Piercer (MR)",
+   "attack": 180,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 120
+    }
+   ]
+  },
+  "10889": {
+   "en": "Spark Gold Piercer (MR)",
+   "attack": 168,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 120
+    }
+   ]
+  },
+  "10890": {
+   "en": "Rage Gold Piercer (MR)",
+   "attack": 204,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 150
+    }
+   ]
+  },
+  "10891": {
+   "en": "Queen Gold Piercer (MR)",
+   "attack": 180,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 330
+    }
+   ]
+  },
+  "10892": {
+   "en": "Stream Gold Piercer (MR)",
+   "attack": 156,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 210
+    }
+   ]
+  },
+  "10893": {
+   "en": "Decay Gold Piercer (MR)",
+   "attack": 192,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 120
+    }
+   ]
+  },
+  "10894": {
+   "en": "King Gold Piercer (MR)",
+   "attack": 168,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 120
+    }
+   ]
+  },
+  "10895": {
+   "en": "Horn Gold Piercer (MR)",
+   "attack": 216,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 150
+    }
+   ]
+  },
+  "10896": {
+   "en": "Taroth Arrow \"Thief\" (MR)",
+   "attack": 204,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 150
+    }
+   ]
+  },
+  "10897": {
+   "en": "Taroth Arrow \"Spew\" (MR)",
+   "attack": 216,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 240
+    }
+   ]
+  },
+  "10898": {
+   "en": "Taroth Arrow \"Spark\" (MR)",
+   "attack": 204,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 270
+    }
+   ]
+  },
+  "10899": {
+   "en": "Taroth Arrow \"Rage\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 210
+    }
+   ]
+  },
+  "10900": {
+   "en": "Taroth Arrow \"Queen\" (MR)",
+   "attack": 216,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 330
+    }
+   ]
+  },
+  "10901": {
+   "en": "Taroth Arrow \"Stream\" (MR)",
+   "attack": 180,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 390
+    }
+   ]
+  },
+  "10902": {
+   "en": "Taroth Arrow \"Decay\" (MR)",
+   "attack": 228,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 270
+    }
+   ]
+  },
+  "10903": {
+   "en": "Taroth Arrow \"King\" (MR)",
+   "attack": 216,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 240
+    }
+   ]
+  },
+  "10904": {
+   "en": "Taroth Arrow \"Horn\" (MR)",
+   "attack": 264,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 300
+    }
+   ]
+  },
+  "10905": {
+   "en": "Taroth Arrow \"Water\" (MR)",
+   "attack": 228,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 390
+    }
+   ]
+  },
+  "10906": {
+   "en": "Taroth Arrow \"Thunder\" (MR)",
+   "attack": 228,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 360
+    }
+   ]
+  },
+  "10907": {
+   "en": "Taroth Arrow \"Blast\" (MR)",
+   "attack": 240,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 360
+    }
+   ]
+  },
+  "10908": {
+   "en": "Taroth Arrow \"Fire\" (MR)",
+   "attack": 240,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 360
+    }
+   ]
+  },
+  "10909": {
+   "en": "Kjárr Bow \"Spark\" (MR)",
+   "attack": 216,
+   "elements": [
+    {
+     "type": "Thunder",
+     "value": 240
+    }
+   ]
+  },
+  "10910": {
+   "en": "Kjárr Bow \"Stream\" (MR)",
+   "attack": 204,
+   "elements": [
+    {
+     "type": "Ice",
+     "value": 330
+    }
+   ]
+  },
+  "10911": {
+   "en": "Kjárr Bow \"King\" (MR)",
+   "attack": 234,
+   "elements": [
+    {
+     "type": "Fire",
+     "value": 270
+    }
+   ]
+  },
+  "10912": {
+   "en": "Kjárr Bow \"Decay\" (MR)",
+   "attack": 240,
+   "elements": [
+    {
+     "type": "Dragon",
+     "value": 240
+    }
+   ]
+  },
+  "10913": {
+   "en": "Kjárr Bow \"Water\" (MR)",
+   "attack": 240,
+   "elements": [
+    {
+     "type": "Water",
+     "value": 300
+    }
+   ]
+  },
+  "10914": {
+   "en": "Kjárr Bow \"Blast\" (MR)",
+   "attack": 252,
+   "elements": [
+    {
+     "type": "Blast",
+     "value": 240
+    }
+   ]
+  }
+ },
+ "armor": {
+  "1561": {
+   "en": "Demonlord Hair α+",
+   "res": [
+    1,
+    1,
+    4,
+    1,
+    1
+   ]
+  },
+  "1562": {
+   "en": "Demonlord Cloak α+",
+   "res": [
+    1,
+    1,
+    4,
+    1,
+    1
+   ]
+  },
+  "1563": {
+   "en": "Demonlord Blackarm α+",
+   "res": [
+    1,
+    1,
+    4,
+    1,
+    1
+   ]
+  },
+  "1564": {
+   "en": "Demonlord Leather Belt α+",
+   "res": [
+    1,
+    1,
+    4,
+    1,
+    1
+   ]
+  },
+  "1565": {
+   "en": "Demonlord Boots α+",
+   "res": [
+    1,
+    1,
+    4,
+    1,
+    1
+   ]
+  }
+ },
+ "armorSkills": {
+  "1585": {
+   "en": "Tentacle Greaves γ+",
+   "skills": [
+    [
+     "Constitution",
+     4
+    ],
+    [
+     "Thunder Attack",
+     2
+    ]
+   ],
+   "note": "Kiranico: Namielle γ+ suma Ataque de trueno 2 en el set"
+  }
+ }
+}

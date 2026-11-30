@@ -4,14 +4,23 @@
 // Uso:
 //   node scripts/build-data.mjs                 -> descarga los CSV desde GitHub (commit fijado)
 //   node scripts/build-data.mjs /ruta/MHWorldData -> usa un clon local
+//   --raw <archivo>  escribe los datos SIN aplicar data-overrides/ (lo usa sync-kiranico.mjs)
+//
+// Después aplica data-overrides/kiranico.json: correcciones contrastadas con los datos del juego.
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import Papa from 'papaparse'
 
+const args = process.argv.slice(2)
+const rawIdx = args.indexOf('--raw')
+const RAW_OUT = rawIdx >= 0 ? path.resolve(args[rawIdx + 1]) : null
+const positional = args.filter((a, i) => !a.startsWith('--') && (rawIdx < 0 || i !== rawIdx + 1))
+
 const COMMIT = 'be7362213d7d1e30b794e3b58d3f87712035658d'
 const RAW = `https://raw.githubusercontent.com/gatheringhallstudios/MHWorldData/${COMMIT}/source_data/`
-const localRoot = process.argv[2]
-const OUT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../public/data/mhw-data.json')
+const localRoot = positional[0]
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
+const OUT = path.join(ROOT, 'public/data/mhw-data.json')
 
 async function readCsv(rel) {
   let text
@@ -39,6 +48,7 @@ const [
   armorBase, armorTr, armorSkills, setBase, setTr, bonusBase, bonusTr,
   decoBase, decoTr, charmBase, charmTr,
   weaponBase, weaponTr, sharpness,
+  toolBase, toolTr,
 ] = await Promise.all([
   'skills/skill_base.csv', 'skills/skill_base_translations.csv', 'skills/skill_levels.csv',
   'armors/armor_base.csv', 'armors/armor_base_translations.csv', 'armors/armor_skills_ext.csv',
@@ -47,6 +57,7 @@ const [
   'decorations/decoration_base.csv', 'decorations/decoration_base_translations.csv',
   'charms/charm_base.csv', 'charms/charm_base_translations.csv',
   'weapons/weapon_base.csv', 'weapons/weapon_base_translations.csv', 'weapons/weapon_sharpness.csv',
+  'tools/tool_base.csv', 'tools/tool_base_translations.csv',
 ].map(readCsv))
 
 // ---------- Habilidades ----------
@@ -208,13 +219,65 @@ const weapons = weaponBase.map((w) => {
   }
 })
 
+// ---------- Herramientas especializadas (mantos y potenciadores mejorados de Iceborne) ----------
+const toolTrM = translations(toolTr)
+const tools = toolBase.map((t) => {
+  const name = norm(t.name_en)
+  return {
+    id: num(t.id),
+    en: name,
+    es: norm(toolTrM.get(name)?.name_es) || name,
+    type: t.tool_type,
+    slots: [t.slot_1, t.slot_2, t.slot_3].map(num).filter((x) => x > 0),
+    duration: num(t.duration_upgraded) || num(t.duration),
+    recharge: num(t.recharge),
+  }
+})
+
 const out = {
   source: { repo: 'gatheringhallstudios/MHWorldData', commit: COMMIT, license: 'MIT' },
   generatedAt: new Date().toISOString(),
-  skills, setBonuses, armor, decorations, charms, weapons,
+  skills, setBonuses, armor, decorations, charms, weapons, tools,
 }
+if (RAW_OUT) {
+  await fs.writeFile(RAW_OUT, JSON.stringify(out))
+  console.log(`Datos sin correcciones -> ${RAW_OUT}`)
+  process.exit(0)
+}
+
+// ---------- Correcciones contrastadas con el juego (Kiranico) ----------
+const overrides = JSON.parse(await fs.readFile(path.join(ROOT, 'data-overrides/kiranico.json'), 'utf8').catch(() => 'null'))
+if (overrides) {
+  const wById = new Map(weapons.map((w) => [w.id, w]))
+  const aById = new Map(armor.map((a) => [a.id, a]))
+  let nw = 0, na = 0
+  for (const [id, fix] of Object.entries(overrides.weapons ?? {})) {
+    const w = wById.get(Number(id))
+    if (!w) continue
+    const { en: _en, ...rest } = fix
+    Object.assign(w, rest)
+    nw++
+  }
+  for (const [id, fix] of Object.entries(overrides.armor ?? {})) {
+    const a = aById.get(Number(id))
+    if (!a) continue
+    if (fix.res) a.res = fix.res
+    if (fix.slots) a.slots = fix.slots
+    if (fix.defBase != null) a.def[0] = fix.defBase
+    if (fix.defAugmented != null) a.def[2] = fix.defAugmented
+    na++
+  }
+  for (const [id, fix] of Object.entries(overrides.armorSkills ?? {})) {
+    const a = aById.get(Number(id))
+    if (!a) continue
+    a.skills = fix.skills.map(([name, lvl]) => [skillId.get(name), lvl]).filter(([s]) => s != null)
+    na++
+  }
+  console.log(`Correcciones de Kiranico aplicadas: ${nw} armas, ${na} armaduras`)
+}
+
 await fs.mkdir(path.dirname(OUT), { recursive: true })
 await fs.writeFile(OUT, JSON.stringify(out))
 const kb = (await fs.stat(OUT)).size / 1024
 console.log(`OK -> ${OUT} (${kb.toFixed(0)} KB)`)
-console.log(Object.fromEntries(['skills', 'setBonuses', 'armor', 'decorations', 'charms', 'weapons'].map((k) => [k, out[k].length])))
+console.log(Object.fromEntries(['skills', 'setBonuses', 'armor', 'decorations', 'charms', 'weapons', 'tools'].map((k) => [k, out[k].length])))
